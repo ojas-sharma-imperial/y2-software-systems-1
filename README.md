@@ -7,7 +7,7 @@ This GitHub repository contains the code for a UNIX shell implemented in C. This
 | Name | GitHub Username | CID |
 | :---: | :---: | :---: |
 | Ojas Sharma | ojas-sharma-imperial | 02659577 |
-| Ruben Smith Chinchon | Severesto9286 | --- |
+| Ruben Smith Chinchon | Severesto9286 | 02661308 |
 
 ## Features
 
