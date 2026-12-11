@@ -9,6 +9,10 @@ This GitHub repository contains the code for a UNIX shell implemented in C. This
 | Ojas Sharma | ojas-sharma-imperial | 02659577 |
 | Ruben Smith Chinchon | Severesto9286 | 02661308 |
 
+## Contributions
+
+We largely split the two assignments, with Ojas working on A1 and Ruben on A2. Where we needed help we collaborated on tasks, and we ensured to keep up-to-date README files to document different sections of code and general strategies.
+
 ## Features
 
 ### Basic Commands
