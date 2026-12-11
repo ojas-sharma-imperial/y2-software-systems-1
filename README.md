@@ -2,7 +2,12 @@
 
 ## Overview
 
-This GitHub repository contains the code for a UNIX shell implemented in C. This README file contains the general strategy behind the tasks and the features implemented.
+This GitHub repository contains the code for a UNIX shell implemented in C. This README file contains the general strategy behind the tasks and the features implemented. Details of our group are below:
+
+| Name | GitHub Username | CID |
+| :---: | :---: | :---: |
+| Ojas Sharma | ojas-sharma-imperial | 02659577 |
+| Ruben Smith Chinchon | Severesto9286 | --- |
 
 ## Features
 
@@ -30,7 +35,7 @@ The semicolon acts as a delimiter to allow for completely independent commands i
 
 ### Subshells
 
-A subshell is a child process of the shell that itself runs a shell process. Since the subshells could be nested, the program utilises recursion to implement these. If there are no subshells in the current command, the shell executes it as normal.
+A subshell is a child process of the shell that itself runs a shell process. Since the subshells could be nested, the program utilises recursion to implement these. If there are no subshells in the current command, the shell executes it as normal. It makes sense to utilise recursion in this case instead of a stack, since each parent shell can be seen to launch a child shell (and the child shell can launch its own child in nesting, and so on).
 
 If there are one or more subshells, the current shell extracts the largest subshell (of depth 1) and sends all of that as an argument to the next shell. It uses the linux file `/proc/self/exe` to launch itself as a child of itself, and uses the flag `-s` to indicate that this is a child shell, meaning it shouldn't look for user input, and should instead take the arguments given by its parent shell.
 
